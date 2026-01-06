@@ -45,8 +45,8 @@ export function Layout() {
       return true;
     } catch (error) {
       const message =
-        error.response.data.message ||
-        error.response.data.error ||
+        error.response?.data?.message ||
+        error.response?.data?.error ||
         error.message;
 
       setAuthError(message || "Login failed");
